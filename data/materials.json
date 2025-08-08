@@ -1,0 +1,902 @@
+[
+  {
+    "id": "test_castorama_0",
+    "name": "Product 1 - Tiles",
+    "category": "tiles",
+    "supplier": "castorama",
+    "price": {
+      "value": 43.92,
+      "currency": "EUR",
+      "raw_text": "95.34 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-0",
+    "image_url": "https://www.castorama.fr/images/test-0.jpg",
+    "measurement_unit": "m²",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616423+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_1",
+    "name": "Product 2 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 76.01,
+      "currency": "EUR",
+      "raw_text": "76.59 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-1",
+    "image_url": "https://www.leroymerlin.fr/images/test-1.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616490+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_2",
+    "name": "Product 3 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 179.48,
+      "currency": "EUR",
+      "raw_text": "44.21 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-2",
+    "image_url": "https://www.leroymerlin.fr/images/test-2.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616517+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_3",
+    "name": "Product 4 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 165.1,
+      "currency": "EUR",
+      "raw_text": "11.42 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.leroymerlin.fr/products/test-product-3",
+    "image_url": "https://www.leroymerlin.fr/images/test-3.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616531+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_4",
+    "name": "Product 5 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 143.9,
+      "currency": "EUR",
+      "raw_text": "62.36 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-4",
+    "image_url": "https://www.castorama.fr/images/test-4.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616543+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_5",
+    "name": "Product 6 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 136.44,
+      "currency": "EUR",
+      "raw_text": "12.23 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.castorama.fr/products/test-product-5",
+    "image_url": "https://www.castorama.fr/images/test-5.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616555+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_6",
+    "name": "Product 7 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 138.68,
+      "currency": "EUR",
+      "raw_text": "192.58 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-6",
+    "image_url": "https://www.castorama.fr/images/test-6.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616567+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_7",
+    "name": "Product 8 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 28.65,
+      "currency": "EUR",
+      "raw_text": "96.28 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.leroymerlin.fr/products/test-product-7",
+    "image_url": "https://www.leroymerlin.fr/images/test-7.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616579+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_8",
+    "name": "Product 9 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 168.85,
+      "currency": "EUR",
+      "raw_text": "139.64 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.leroymerlin.fr/products/test-product-8",
+    "image_url": "https://www.leroymerlin.fr/images/test-8.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616591+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_9",
+    "name": "Product 10 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 95.17,
+      "currency": "EUR",
+      "raw_text": "69.99 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-9",
+    "image_url": "https://www.castorama.fr/images/test-9.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616602+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_10",
+    "name": "Product 11 - Tiles",
+    "category": "tiles",
+    "supplier": "castorama",
+    "price": {
+      "value": 117.34,
+      "currency": "EUR",
+      "raw_text": "177.65 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.castorama.fr/products/test-product-10",
+    "image_url": "https://www.castorama.fr/images/test-10.jpg",
+    "measurement_unit": "m²",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616614+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_11",
+    "name": "Product 12 - Sinks",
+    "category": "sinks",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 184.85,
+      "currency": "EUR",
+      "raw_text": "116.35 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-11",
+    "image_url": "https://www.leroymerlin.fr/images/test-11.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616626+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_12",
+    "name": "Product 13 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 175.5,
+      "currency": "EUR",
+      "raw_text": "88.35 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-12",
+    "image_url": "https://www.castorama.fr/images/test-12.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616636+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_13",
+    "name": "Product 14 - Sinks",
+    "category": "sinks",
+    "supplier": "castorama",
+    "price": {
+      "value": 109.94,
+      "currency": "EUR",
+      "raw_text": "170.32 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-13",
+    "image_url": "https://www.castorama.fr/images/test-13.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616647+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_14",
+    "name": "Product 15 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 57.32,
+      "currency": "EUR",
+      "raw_text": "153.77 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.leroymerlin.fr/products/test-product-14",
+    "image_url": "https://www.leroymerlin.fr/images/test-14.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616659+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_15",
+    "name": "Product 16 - Sinks",
+    "category": "sinks",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 95.65,
+      "currency": "EUR",
+      "raw_text": "77.51 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-15",
+    "image_url": "https://www.leroymerlin.fr/images/test-15.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616671+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_16",
+    "name": "Product 17 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 190.89,
+      "currency": "EUR",
+      "raw_text": "104.63 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-16",
+    "image_url": "https://www.leroymerlin.fr/images/test-16.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616682+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_17",
+    "name": "Product 18 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 130.96,
+      "currency": "EUR",
+      "raw_text": "18.14 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-17",
+    "image_url": "https://www.castorama.fr/images/test-17.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616695+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_18",
+    "name": "Product 19 - Sinks",
+    "category": "sinks",
+    "supplier": "castorama",
+    "price": {
+      "value": 72.07,
+      "currency": "EUR",
+      "raw_text": "114.57 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-18",
+    "image_url": "https://www.castorama.fr/images/test-18.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616706+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_19",
+    "name": "Product 20 - Sinks",
+    "category": "sinks",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 54.54,
+      "currency": "EUR",
+      "raw_text": "187.00 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-19",
+    "image_url": "https://www.leroymerlin.fr/images/test-19.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616718+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_20",
+    "name": "Product 21 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 86.58,
+      "currency": "EUR",
+      "raw_text": "113.08 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.castorama.fr/products/test-product-20",
+    "image_url": "https://www.castorama.fr/images/test-20.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616730+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_21",
+    "name": "Product 22 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 98.64,
+      "currency": "EUR",
+      "raw_text": "143.25 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-21",
+    "image_url": "https://www.castorama.fr/images/test-21.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616741+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_22",
+    "name": "Product 23 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 76.28,
+      "currency": "EUR",
+      "raw_text": "155.47 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-22",
+    "image_url": "https://www.leroymerlin.fr/images/test-22.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616752+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_23",
+    "name": "Product 24 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 13.32,
+      "currency": "EUR",
+      "raw_text": "103.62 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.castorama.fr/products/test-product-23",
+    "image_url": "https://www.castorama.fr/images/test-23.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616762+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_24",
+    "name": "Product 25 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 64.33,
+      "currency": "EUR",
+      "raw_text": "120.45 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.leroymerlin.fr/products/test-product-24",
+    "image_url": "https://www.leroymerlin.fr/images/test-24.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616774+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_25",
+    "name": "Product 26 - Sinks",
+    "category": "sinks",
+    "supplier": "castorama",
+    "price": {
+      "value": 35.08,
+      "currency": "EUR",
+      "raw_text": "85.00 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-25",
+    "image_url": "https://www.castorama.fr/images/test-25.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616785+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_26",
+    "name": "Product 27 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 62.62,
+      "currency": "EUR",
+      "raw_text": "20.33 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-26",
+    "image_url": "https://www.castorama.fr/images/test-26.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616795+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_27",
+    "name": "Product 28 - Tiles",
+    "category": "tiles",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 161.27,
+      "currency": "EUR",
+      "raw_text": "47.77 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-27",
+    "image_url": "https://www.leroymerlin.fr/images/test-27.jpg",
+    "measurement_unit": "m²",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616806+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_28",
+    "name": "Product 29 - Tiles",
+    "category": "tiles",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 158.12,
+      "currency": "EUR",
+      "raw_text": "130.15 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.leroymerlin.fr/products/test-product-28",
+    "image_url": "https://www.leroymerlin.fr/images/test-28.jpg",
+    "measurement_unit": "m²",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616818+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_29",
+    "name": "Product 30 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 89.76,
+      "currency": "EUR",
+      "raw_text": "139.25 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-29",
+    "image_url": "https://www.castorama.fr/images/test-29.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616828+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_30",
+    "name": "Product 31 - Sinks",
+    "category": "sinks",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 176.83,
+      "currency": "EUR",
+      "raw_text": "90.81 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.leroymerlin.fr/products/test-product-30",
+    "image_url": "https://www.leroymerlin.fr/images/test-30.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616839+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_31",
+    "name": "Product 32 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 60.34,
+      "currency": "EUR",
+      "raw_text": "145.64 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-31",
+    "image_url": "https://www.leroymerlin.fr/images/test-31.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616855+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_32",
+    "name": "Product 33 - Sinks",
+    "category": "sinks",
+    "supplier": "castorama",
+    "price": {
+      "value": 88.86,
+      "currency": "EUR",
+      "raw_text": "65.02 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-32",
+    "image_url": "https://www.castorama.fr/images/test-32.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616865+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_33",
+    "name": "Product 34 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 51.79,
+      "currency": "EUR",
+      "raw_text": "160.48 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.castorama.fr/products/test-product-33",
+    "image_url": "https://www.castorama.fr/images/test-33.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616877+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_34",
+    "name": "Product 35 - Sinks",
+    "category": "sinks",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 28.54,
+      "currency": "EUR",
+      "raw_text": "27.57 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.leroymerlin.fr/products/test-product-34",
+    "image_url": "https://www.leroymerlin.fr/images/test-34.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.616887+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_35",
+    "name": "Product 36 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 132.22,
+      "currency": "EUR",
+      "raw_text": "67.73 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-35",
+    "image_url": "https://www.castorama.fr/images/test-35.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616898+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_36",
+    "name": "Product 37 - Sinks",
+    "category": "sinks",
+    "supplier": "castorama",
+    "price": {
+      "value": 109.44,
+      "currency": "EUR",
+      "raw_text": "192.59 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-36",
+    "image_url": "https://www.castorama.fr/images/test-36.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616908+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_37",
+    "name": "Product 38 - Tiles",
+    "category": "tiles",
+    "supplier": "castorama",
+    "price": {
+      "value": 51.3,
+      "currency": "EUR",
+      "raw_text": "100.45 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.castorama.fr/products/test-product-37",
+    "image_url": "https://www.castorama.fr/images/test-37.jpg",
+    "measurement_unit": "m²",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.616917+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_38",
+    "name": "Product 39 - Sinks",
+    "category": "sinks",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 24.2,
+      "currency": "EUR",
+      "raw_text": "160.66 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-38",
+    "image_url": "https://www.leroymerlin.fr/images/test-38.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616928+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_39",
+    "name": "Product 40 - Toilets",
+    "category": "toilets",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 124.36,
+      "currency": "EUR",
+      "raw_text": "152.01 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-39",
+    "image_url": "https://www.leroymerlin.fr/images/test-39.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616940+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_40",
+    "name": "Product 41 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 56.25,
+      "currency": "EUR",
+      "raw_text": "35.58 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-40",
+    "image_url": "https://www.castorama.fr/images/test-40.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616963+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_41",
+    "name": "Product 42 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 193.46,
+      "currency": "EUR",
+      "raw_text": "116.37 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-41",
+    "image_url": "https://www.leroymerlin.fr/images/test-41.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616974+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_42",
+    "name": "Product 43 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 24.99,
+      "currency": "EUR",
+      "raw_text": "76.36 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.leroymerlin.fr/products/test-product-42",
+    "image_url": "https://www.leroymerlin.fr/images/test-42.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616987+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_43",
+    "name": "Product 44 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 15.8,
+      "currency": "EUR",
+      "raw_text": "40.48 €"
+    },
+    "brand": "Delinia",
+    "url": "https://www.castorama.fr/products/test-product-43",
+    "image_url": "https://www.castorama.fr/images/test-43.jpg",
+    "measurement_unit": "pièce",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.616997+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_44",
+    "name": "Product 45 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 39.06,
+      "currency": "EUR",
+      "raw_text": "99.83 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.castorama.fr/products/test-product-44",
+    "image_url": "https://www.castorama.fr/images/test-44.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.617008+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_castorama_45",
+    "name": "Product 46 - Toilets",
+    "category": "toilets",
+    "supplier": "castorama",
+    "price": {
+      "value": 51.8,
+      "currency": "EUR",
+      "raw_text": "109.63 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-45",
+    "image_url": "https://www.castorama.fr/images/test-45.jpg",
+    "measurement_unit": "pièce",
+    "availability": "limited_stock",
+    "updated_at": "2025-08-08T08:38:57.617020+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_46",
+    "name": "Product 47 - Tiles",
+    "category": "tiles",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 144.01,
+      "currency": "EUR",
+      "raw_text": "192.01 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-46",
+    "image_url": "https://www.leroymerlin.fr/images/test-46.jpg",
+    "measurement_unit": "m²",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.617030+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_leroymerlin_47",
+    "name": "Product 48 - Paint",
+    "category": "paint",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 67.5,
+      "currency": "EUR",
+      "raw_text": "56.02 €"
+    },
+    "brand": "Artens",
+    "url": "https://www.leroymerlin.fr/products/test-product-47",
+    "image_url": "https://www.leroymerlin.fr/images/test-47.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.617039+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  },
+  {
+    "id": "test_castorama_48",
+    "name": "Product 49 - Paint",
+    "category": "paint",
+    "supplier": "castorama",
+    "price": {
+      "value": 22.03,
+      "currency": "EUR",
+      "raw_text": "50.07 €"
+    },
+    "brand": "GoodHome",
+    "url": "https://www.castorama.fr/products/test-product-48",
+    "image_url": "https://www.castorama.fr/images/test-48.jpg",
+    "measurement_unit": "pièce",
+    "availability": "out_of_stock",
+    "updated_at": "2025-08-08T08:38:57.617051+00:00",
+    "source_url": "https://www.castorama.fr"
+  },
+  {
+    "id": "test_leroymerlin_49",
+    "name": "Product 50 - Tiles",
+    "category": "tiles",
+    "supplier": "leroymerlin",
+    "price": {
+      "value": 94.33,
+      "currency": "EUR",
+      "raw_text": "18.78 €"
+    },
+    "brand": "Sensea",
+    "url": "https://www.leroymerlin.fr/products/test-product-49",
+    "image_url": "https://www.leroymerlin.fr/images/test-49.jpg",
+    "measurement_unit": "m²",
+    "availability": "in_stock",
+    "updated_at": "2025-08-08T08:38:57.617061+00:00",
+    "source_url": "https://www.leroymerlin.fr"
+  }
+]

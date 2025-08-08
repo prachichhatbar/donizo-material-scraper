@@ -1,0 +1,109 @@
+suppliers:
+  leroymerlin:
+    base_url: "https://www.leroymerlin.fr"
+    categories:
+      tiles:
+        url: "/carrelage-parquet/carrelage/carrelage-sol-interieur/"
+        selectors:
+          product_card: ".product-card"
+          name: ".product-card__name"
+          price: ".price__value"
+          brand: ".product-card__brand"
+          url: "a"
+          image: ".product-card__image img"
+          availability: ".stock-info"
+        pagination:
+          next_button: ".pagination__next"
+          max_pages: 10
+      toilets:
+        url: "/sanitaire/wc/"
+        selectors:
+          product_card: ".product-card"
+          name: ".product-card__name" 
+          price: ".price__value"
+          brand: ".product-card__brand"
+          url: "a"
+          image: ".product-card__image img"
+          availability: ".stock-info"
+        pagination:
+          next_button: ".pagination__next"
+          max_pages: 5
+      paint:
+        url: "/peinture/"
+        selectors:
+          product_card: ".product-card"
+          name: ".product-card__name"
+          price: ".price__value"
+          brand: ".product-card__brand"
+          url: "a"
+          image: ".product-card__image img"
+          availability: ".stock-info"
+        pagination:
+          next_button: ".pagination__next"
+          max_pages: 5
+      sinks:
+        url: "/sanitaire/lavabo-vasque/"
+        selectors:
+          product_card: ".product-card"
+          name: ".product-card__name"
+          price: ".price__value"
+          brand: ".product-card__brand"
+          url: "a"
+          image: ".product-card__image img"
+          availability: ".stock-info"
+        pagination:
+          next_button: ".pagination__next"
+          max_pages: 3
+
+  castorama:
+    base_url: "https://www.castorama.fr"
+    categories:
+      tiles:
+        url: "/carrelage/carrelage-sol/"
+        selectors:
+          product_card: ".product-item"
+          name: ".product-title"
+          price: ".price"
+          brand: ".brand-name"
+          url: "a"
+          image: ".product-image img"
+        pagination:
+          next_button: ".next-page"
+          max_pages: 5
+
+scraper_settings:
+  delay_between_requests: 2
+  max_retries: 3
+  timeout: 30
+  user_agents:
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+    - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  headers:
+    Accept-Language: "fr-FR,fr;q=0.9,en;q=0.8"
+    Accept-Encoding: "gzip, deflate, br"
+    Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+
+vector_db_settings:
+  embedding_fields:
+    - "name"
+    - "category"
+    - "brand"
+    - "measurement_unit"
+  similarity_threshold: 0.8
+  dimensions: 384  # For sentence-transformers models
+  
+output_settings:
+  formats: ["json", "csv"]
+  include_metadata: true
+  versioning: true
+  batch_size: 1000
+
+automation_settings:
+  auto_sync:
+    enabled: true
+    frequency: "monthly"  # daily, weekly, monthly
+    max_price_change_alert: 0.15  # 15% price change triggers alert
+  data_validation:
+    required_fields: ["name", "price", "category", "supplier"]
+    price_range_validation: true
+    duplicate_detection: true
